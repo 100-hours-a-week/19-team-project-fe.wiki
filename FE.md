@@ -1,5 +1,7 @@
 # 19-team-project-fe
 
+#노션 링크
+[바로가기](https://www.notion.so/113479d6ced281ee9167f3deaa30ede2?source=copy_link)
 ## 기술 스택 정리
 
 | 영역 | 기술 |
