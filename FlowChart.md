@@ -57,7 +57,7 @@
 
 ## <mark>  채팅 요청 관리 </mark> 
 
-<a href="https://github.com/user-attachments/assets/056762ea-9866-4c10-9c49-10391326e1a4"> <img src="https://github.com/user-attachments/assets/056762ea-9866-4c10-9c49-10391326e1a4" width="800"/> </a>
+<a href="https://github.com/user-attachments/assets/7954037e-91c0-4c5d-86b5-494e650277ae"> <img src="https://github.com/user-attachments/assets/7954037e-91c0-4c5d-86b5-494e650277ae" width="800"/> </a>
 
 > *(이미지를 클릭할 경우 원본 크기로 확대됩니다.)*
 
