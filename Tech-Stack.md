@@ -207,7 +207,7 @@ Next.js는 UI 렌더링 프레임워크에 그치지 않고, API Routes 및 App 
 
 ## 2.1 전역 상태 관리 – Zustand
 
-### 비교 검토
+### 비교 검토 [(정리)](https://github.com/100-hours-a-week/19-team-project-fe/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EB%8F%84%EA%B5%AC-%EB%B9%84%EA%B5%90-(Redux-RTK-vs-Zustand-vs-Recoil-vs-Jotai))
 
 | 항목 | Redux / RTK | Recoil | Jotai | Zustand |
 | --- | --- | --- | --- | --- |
