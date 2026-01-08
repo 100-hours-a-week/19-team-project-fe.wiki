@@ -40,7 +40,7 @@
 
 ## <mark> 채팅 & 레포트 플로우 </mark> 
 
-<img src="https://github.com/user-attachments/assets/ca219e93-140f-4844-b55a-dc9926ea6a21" width="800"/>
+<a href="https://github.com/user-attachments/assets/ca219e93-140f-4844-b55a-dc9926ea6a21"> <img src="https://github.com/user-attachments/assets/ca219e93-140f-4844-b55a-dc9926ea6a21" width="800"/> </a>
 
 ### 설명
 
@@ -53,7 +53,7 @@
 
 ## <mark>  채팅 요청 관리 </mark> 
 
-<img src="https://github.com/user-attachments/assets/056762ea-9866-4c10-9c49-10391326e1a4" width="800"/>
+<a href="https://github.com/user-attachments/assets/056762ea-9866-4c10-9c49-10391326e1a4"> <img src="https://github.com/user-attachments/assets/056762ea-9866-4c10-9c49-10391326e1a4" width="800"/> </a>
 
 ### 설명
 
@@ -65,7 +65,7 @@
 
 ## <mark> 마이페이지 </mark> 
 
-<img src="https://github.com/user-attachments/assets/25f4adcf-7979-457d-898d-ecf8947165d4" width="800"/>
+<a href="https://github.com/user-attachments/assets/25f4adcf-7979-457d-898d-ecf8947165d4"> <img src="https://github.com/user-attachments/assets/25f4adcf-7979-457d-898d-ecf8947165d4" width="800"/> </a>
 
 ### 설명
 
