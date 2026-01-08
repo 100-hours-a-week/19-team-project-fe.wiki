@@ -28,6 +28,8 @@
 
 <a href="https://github.com/user-attachments/assets/fa62777f-c619-4b7d-8370-5f74c089741a"> <img src="https://github.com/user-attachments/assets/fa62777f-c619-4b7d-8370-5f74c089741a" width="800"/> </a>
 
+> *(이미지를 클릭할 경우 원본 크기로 확대됩니다.)*
+
 ### 설명
 
 * 소셜 로그인을 필수로 사용합니다.
@@ -42,6 +44,8 @@
 
 <a href="https://github.com/user-attachments/assets/ca219e93-140f-4844-b55a-dc9926ea6a21"> <img src="https://github.com/user-attachments/assets/ca219e93-140f-4844-b55a-dc9926ea6a21" width="800"/> </a>
 
+> *(이미지를 클릭할 경우 원본 크기로 확대됩니다.)*
+
 ### 설명
 
 * 구직자는 현직자를 검색하고 상담 요청을 보낼 수 있습니다.
@@ -55,6 +59,8 @@
 
 <a href="https://github.com/user-attachments/assets/056762ea-9866-4c10-9c49-10391326e1a4"> <img src="https://github.com/user-attachments/assets/056762ea-9866-4c10-9c49-10391326e1a4" width="800"/> </a>
 
+> *(이미지를 클릭할 경우 원본 크기로 확대됩니다.)*
+
 ### 설명
 
 * 구직자는 자신이 보낸 채팅 요청의 상태를 확인할 수 있습니다.
@@ -66,6 +72,8 @@
 ## <mark> 마이페이지 </mark> 
 
 <a href="https://github.com/user-attachments/assets/25f4adcf-7979-457d-898d-ecf8947165d4"> <img src="https://github.com/user-attachments/assets/25f4adcf-7979-457d-898d-ecf8947165d4" width="800"/> </a>
+
+> *(이미지를 클릭할 경우 원본 크기로 확대됩니다.)*
 
 ### 설명
 
