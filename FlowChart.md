@@ -1,11 +1,11 @@
-#  프로젝트 소개
+#  <mark> 프로젝트 소개 </mark> 
 
 현직자와 구직자를 연결하여 **커리어 상담 및 채팅**, **이력서 관리**, **레포트 피드백** 기능을 제공하는 서비스입니다.
 소셜 로그인부터 채팅, 요청 관리, 레포트 생성까지의 전반적인 사용자 흐름을 설계했습니다.
 
 ---
 
-## 서비스 구조 개요
+## <mark>  서비스 구조 개요 </mark> 
 
 서비스는 다음과 같은 주요 기능 흐름으로 구성되어 있습니다.
 
@@ -17,14 +17,14 @@
 
 ---
 
-## 인덱스
+## <mark> 인덱스 </mark> 
 
 <img src="https://github.com/user-attachments/assets/a867efc6-8cbd-4fa8-b828-64603446effe" width="500"/>
 
 
 ---
 
-## 로그인 / 회원가입 플로우
+## <mark> 로그인 / 회원가입 플로우 </mark> 
 
 <img src="https://github.com/user-attachments/assets/fa62777f-c619-4b7d-8370-5f74c089741a" width="800"/>
 
@@ -38,7 +38,7 @@
 
 ---
 
-## 채팅 & 레포트 플로우
+## <mark> 채팅 & 레포트 플로우 </mark> 
 
 <img src="https://github.com/user-attachments/assets/ca219e93-140f-4844-b55a-dc9926ea6a21" width="800"/>
 
@@ -51,7 +51,7 @@
 
 ---
 
-## 채팅 요청 관리
+## <mark>  채팅 요청 관리 </mark> 
 
 <img src="https://github.com/user-attachments/assets/056762ea-9866-4c10-9c49-10391326e1a4" width="800"/>
 
@@ -63,7 +63,7 @@
 
 ---
 
-## 마이페이지
+## <mark> 마이페이지 </mark> 
 
 <img src="https://github.com/user-attachments/assets/25f4adcf-7979-457d-898d-ecf8947165d4" width="800"/>
 
