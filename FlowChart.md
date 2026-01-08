@@ -26,7 +26,7 @@
 
 ## <mark> 로그인 / 회원가입 플로우 </mark> 
 
-<img src="https://github.com/user-attachments/assets/fa62777f-c619-4b7d-8370-5f74c089741a" width="800"/>
+<a href="https://github.com/user-attachments/assets/fa62777f-c619-4b7d-8370-5f74c089741a"> <img src="https://github.com/user-attachments/assets/fa62777f-c619-4b7d-8370-5f74c089741a" width="800"/> </a>
 
 ### 설명
 
