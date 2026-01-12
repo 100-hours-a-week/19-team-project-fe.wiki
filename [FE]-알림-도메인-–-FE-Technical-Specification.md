@@ -117,7 +117,7 @@ Notification 도메인은 “전역 UI + 실시간 수신”이라는 특성 때
 
 ## **2. 주요 페이지 / 컴포넌트 구조 (Notification Domain)**
 ### **시퀀스 다이어그램**
-<img width="8191" height="5617" alt="알림" src="https://github.com/user-attachments/assets/3d3c0a1f-4547-449b-a944-0bb758913cd0" />
+<img width="800" height="500" alt="알림" src="https://github.com/user-attachments/assets/3d3c0a1f-4547-449b-a944-0bb758913cd0" />
 
 ### **2.1 페이지 (Pages)**
 
