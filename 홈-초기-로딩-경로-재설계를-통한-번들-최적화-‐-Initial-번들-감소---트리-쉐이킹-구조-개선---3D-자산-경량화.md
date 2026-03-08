@@ -356,7 +356,33 @@ Initial 번들은 큰 변화 없이 유지되었습니다.
 
 ## C. Splash 3D 자산 경량화
 
-### 자산 변경
+
+1. `card.glb` 대체 자산 제작/적용  
+- 기존 `card.glb`를 더 가벼운 호환 버전 `card.safe-compat.glb`로 교체 가능한 형태로 준비  
+- 코드에서 로드 경로를 기존 파일에서 새 파일로 변경
+
+```ts
+// before
+const cardGLB = '/assets/lanyard/card.glb';
+
+// after
+const cardGLB = '/assets/lanyard/card.safe-compat.glb';
+```
+
+2. 텍스처 포맷 최적화 (`png → webp`)  
+- `lanyard.png`를 `lanyard.webp`로 변환해 용량 절감  
+- 코드 로드 경로를 `png`에서 `webp`로 변경
+
+```ts
+// before
+const lanyard = '/assets/lanyard/lanyard.png';
+
+// after
+const lanyard = '/assets/lanyard/lanyard.webp';
+```
+
+3. 결과 검증  
+
 
 | 자산                 |      변경 전 |      변경 후 |     감소 |
 | ------------------ | --------: | --------: | -----: |
